@@ -49,97 +49,53 @@ My interests lie in developing practical AI solutions, integrating language mode
 
 ---
 
-### Links & Resume
+###
 
-- [LinkedIn](https://www.linkedin.com/in/sanjeethprakash/)
-- [Portfolio](https://sanjeeth-portfolio.netlify.app)
-- [GitHub](https://github.com/Sanjeeth-Prakash)
-- [Contact me for my resume](mailto:sanjeethprakash2004@gmail.com)
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="60" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="60" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
+</div>
 
----
+###
 
-### Languages and Tools
+<div data-importer="socials" align="center">
+  <a href="Sanjeeth-Prakash" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="sxnjxxth_" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
+  </a>
+  <a href="https://www.instagram.com/sxnjxxth/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
+  </a>
+</div>
 
-#### Programming Languages
+###
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://streak-stats.demolab.com?user=Sanjeeth-Prakash&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+</div>
 
-#### IDEs and Tools
+###
 
-<p>
-<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/SUMO-Traffic%20Simulation-444444?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=adobe-after-effects&logoColor=white"/>
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-</p>
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph.svg?game=breakout">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph.svg?game=breakout">
+</picture>
 
-#### Libraries, Frameworks and AI Technologies
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=matplotlib&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=black"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-5C4EE5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WebSockets-4A90E2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=opencv&logoColor=black"/>
-</p>
-
----
-
-## Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| **Privacy Preservation of Medical Records** | Developed a privacy-preserving data processing workflow combining PII redaction, k-anonymity, and differential privacy to reduce the exposure of sensitive information while supporting data analysis. | Python, Pandas, NLP, Scikit-learn |
-| **Personalized E-commerce Recommendation System** | Developed and experimented with personalized recommendation approaches combining graph-based learning and reinforcement learning. Used GraphSAGE, DQN, and Double DQN to model user interactions and improve recommendation strategies. *(Bellcorp Studio)* | Python, PyTorch, Graph Neural Networks, Reinforcement Learning |
-| **Adaptive Traffic Light System for Emergency Vehicle Prioritization** | Designed an intelligent traffic management system using YOLOv8 for emergency vehicle detection and LLM-guided signal-control decisions. Simulated traffic conditions using SUMO and TraCI. | Python, YOLOv8, LLM, SUMO, TraCI, Unity |
-| **Cine-Frenzy — Mobile App** | Developed an Android movie and TV series tracker featuring content discovery, title search, personalized watchlists, API integration, and local data storage. | Kotlin, Android Studio, Trakt API, Room Database |
-| **[SiteLens AI](https://github.com/Sanjeeth-Prakash/SiteLens-AI)** | Built an AI-powered website and SEO analysis tool that extracts public webpage content, retrieves supporting passages using embeddings, and generates structured business insights and recommendations with verifiable citations. | Python, FastAPI, Gemini, Ollama, RAG, Pydantic |
-
----
-
-### Areas of Interest
-
-AI Engineering · Generative AI · Machine Learning · Backend Development · Data Analytics · Software Engineering
-
----
-
-### Currently Exploring
-
-- Retrieval-Augmented Generation (RAG) and vector databases
-- LLM integration, tool calling, and AI agents
-- Model evaluation, prompt engineering, and structured AI outputs
-- FastAPI, asynchronous Python, and real-time backend systems
-- Reliable, testable, and maintainable AI applications
-
----
-
-**Interested in building practical AI systems and collaborating on meaningful engineering projects.**
+###
 
 [LinkedIn](https://www.linkedin.com/in/sanjeethprakash/) · [Portfolio](https://sanjeeth-portfolio.netlify.app) · [Email](mailto:sanjeethprakash2004@gmail.com)
