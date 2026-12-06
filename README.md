@@ -67,8 +67,8 @@ I'm an Information Technology graduate from **PSG College of Technology**, with 
 ---
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sanjeeth-Prakash&theme=dracula" height="150" alt="Top Languages" />
-  <img src="https://streak-stats.demolab.com?user=Sanjeeth-Prakash&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sanjeeth-Prakash&theme=dracula&refresh=1" height="150" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Sanjeeth-Prakash&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3&refresh=1" height="150" alt="GitHub Streak" />
 </div>
 
 ---
