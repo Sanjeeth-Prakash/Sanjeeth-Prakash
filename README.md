@@ -4,8 +4,6 @@
 
 Information Technology graduate from **PSG College of Technology** with hands-on experience in AI engineering, backend development, and applied machine learning.
 
-[Portfolio](https://sanjeeth-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/sanjeethprakash/) · [Email](mailto:sanjeethprakash2004@gmail.com)
-
 ---
 
 ## Work Experience
