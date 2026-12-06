@@ -34,8 +34,6 @@ I'm an Information Technology graduate from **PSG College of Technology**, with 
 
 ---
 
-###
-
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
   <img width="12" />
@@ -52,7 +50,7 @@ I'm an Information Technology graduate from **PSG College of Technology**, with 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
 </div>
 
-###
+---
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/sanjeethprakash/" target="_blank">
@@ -66,21 +64,13 @@ I'm an Information Technology graduate from **PSG College of Technology**, with 
   </a>
 </div>
 
-###
+---
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=Sanjeeth-Prakash&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeeth-Prakash&layout=compact&theme=dracula&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Sanjeeth-Prakash&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="GitHub Streak" />
 </div>
 
-###
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph.svg?game=breakout">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/pacman-output/breakout-contribution-graph.svg?game=breakout">
-</picture>
-
-###
+---
 
 [LinkedIn](https://www.linkedin.com/in/sanjeethprakash/) · [Portfolio](https://sanjeeth-portfolio.netlify.app) · [Email](mailto:sanjeethprakash2004@gmail.com)
