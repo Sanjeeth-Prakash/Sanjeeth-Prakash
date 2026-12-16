@@ -8,7 +8,7 @@
   <img src="https://www.gitskins.com/api/section/map-legend?username=sanjeeth-prakash&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
 
-<a href="https://github.com/sanjeeth-prakash">GitHub</a> · <a href="https://guns.lol/sxnjxxth">Website</a>
+<a href="https://github.com/sanjeeth-prakash">GitHub</a> · <a href="https://sanjeeth-portfolio.netlify.app">Website</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=light&v=2026-11-11" />
