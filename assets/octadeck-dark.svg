@@ -2,14 +2,11 @@
 <style>*{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}</style>
 <rect width="630" height="160" rx="10" fill="#161B22"/>
 
-<text x="20" y="38" font-size="18" font-weight="700" fill="#E0AFAF">OctaDeck</text>
-<text x="20" y="66" font-size="13" fill="#E6EDF3">Pitch deck generator that turns a brief into a full slide presentation.</text>
-<text x="20" y="90" font-size="12" fill="#8B949e">GPT-4 · pptx · React · Node</text>
+<text x="20" y="38"  font-size="18" font-weight="700" fill="#E0AFAF">OctaDeck</text>
+<text x="20" y="66"  font-size="13" fill="#E6EDF3">Pitch deck generator that turns a brief into a full slide presentation.</text>
+<text x="20" y="90"  font-size="12" fill="#8B949E">GPT-4 · pptx · React · Node</text>
 <line x1="20" y1="108" x2="610" y2="108" stroke="#30363d" stroke-width="1"/>
-<rect x="20" y="118" width="52.5" height="20" rx="4" fill="#0D1117"/>
-<text x="30" y="132" font-size="11" fill="#8B949e">GenAI</text>
-<rect x="84.5" y="118" width="52.5" height="20" rx="4" fill="#0D1117"/>
-<text x="94.5" y="132" font-size="11" fill="#8B949e">React</text>
-<rect x="149" y="118" width="39.5" height="20" rx="4" fill="#0D1117"/>
-<text x="159" y="132" font-size="11" fill="#8B949e">PPT</text>
+<rect x="20" y="118" width="52.5" height="20" rx="4" fill="#0D1117"/><text x="30" y="132" font-size="11" fill="#8B949E">GenAI</text>
+<rect x="84.5" y="118" width="52.5" height="20" rx="4" fill="#0D1117"/><text x="94.5" y="132" font-size="11" fill="#8B949E">React</text>
+<rect x="149" y="118" width="39.5" height="20" rx="4" fill="#0D1117"/><text x="159" y="132" font-size="11" fill="#8B949E">PPT</text>
 </svg>

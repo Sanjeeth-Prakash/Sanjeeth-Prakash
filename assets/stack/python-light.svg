@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="40" viewBox="0 0 72 40">
+<style>*{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}</style>
+<rect width="72" height="40" rx="8" fill="#FFF8F5"/>
+<rect width="72" height="40" rx="8" fill="none" stroke="#E0CECE" stroke-width="1"/>
+<text x="36" y="26" font-size="13" font-weight="600" fill="#1A0A0A" text-anchor="middle">Python</text>
+</svg>

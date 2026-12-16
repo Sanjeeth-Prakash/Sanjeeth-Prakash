@@ -2,14 +2,11 @@
 <style>*{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}</style>
 <rect width="630" height="160" rx="10" fill="#161B22"/>
 
-<text x="20" y="38" font-size="18" font-weight="700" fill="#E0AFAF">Traffic Light AI</text>
-<text x="20" y="66" font-size="13" fill="#E6EDF3">Reinforcement-learning agent that optimises multi-junction signal timing.</text>
-<text x="20" y="90" font-size="12" fill="#8B949e">SUMO · Deep Q-Network · PyTorch</text>
+<text x="20" y="38"  font-size="18" font-weight="700" fill="#E0AFAF">Traffic Light AI</text>
+<text x="20" y="66"  font-size="13" fill="#E6EDF3">Reinforcement-learning agent optimising multi-junction signal timing.</text>
+<text x="20" y="90"  font-size="12" fill="#8B949E">SUMO · Deep Q-Network · PyTorch</text>
 <line x1="20" y1="108" x2="610" y2="108" stroke="#30363d" stroke-width="1"/>
-<rect x="20" y="118" width="33" height="20" rx="4" fill="#0D1117"/>
-<text x="30" y="132" font-size="11" fill="#8B949e">RL</text>
-<rect x="65" y="118" width="65.5" height="20" rx="4" fill="#0D1117"/>
-<text x="75" y="132" font-size="11" fill="#8B949e">PyTorch</text>
-<rect x="142.5" y="118" width="33" height="20" rx="4" fill="#0D1117"/>
-<text x="152.5" y="132" font-size="11" fill="#8B949e">CV</text>
+<rect x="20" y="118" width="33" height="20" rx="4" fill="#0D1117"/><text x="30" y="132" font-size="11" fill="#8B949E">RL</text>
+<rect x="65" y="118" width="65.5" height="20" rx="4" fill="#0D1117"/><text x="75" y="132" font-size="11" fill="#8B949E">PyTorch</text>
+<rect x="142.5" y="118" width="33" height="20" rx="4" fill="#0D1117"/><text x="152.5" y="132" font-size="11" fill="#8B949E">CV</text>
 </svg>

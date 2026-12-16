@@ -89,7 +89,7 @@ async function loadAvatar() {
       const row = [];
       for (let x = 0; x < 40; x++) {
         const v = data[y * 40 + x];
-        row.push(v > 215 ? 0 : v > 165 ? 1 : v > 115 ? 2 : v > 65 ? 3 : 4);
+        row.push(v > 240 ? 0 : v > 210 ? 1 : v > 170 ? 2 : v > 120 ? 3 : 4);
       }
       grid.push(row);
     }
@@ -141,14 +141,12 @@ function nameSVG(name, c, ox, oy, cell = 11, gap = 3) {
     }
   });
 
-  // Background: seeded pseudo-random contribution graph
+  // Background: faint dots only
   let bgRects = '';
   for (let r = 0; r < 7; r++) {
     for (let col = 0; col < totalCols; col++) {
       if (nameSet.has(`${col},${r}`)) continue;
-      const lv = (col * 7 + r * 13 + 42) % 5;
-      const color = lv === 0 ? c.border : c.squares[lv - 1];
-      bgRects += `<rect x="${p(ox + col * step)}" y="${p(oy + r * step)}" width="${cell}" height="${cell}" rx="2" fill="${color}" class="nbg"/>`;
+      bgRects += `<rect x="${p(ox + col * step)}" y="${p(oy + r * step)}" width="${cell}" height="${cell}" rx="2" fill="${c.border}" class="nbg"/>`;
     }
   }
 
@@ -217,7 +215,7 @@ async function genHeader(theme) {
 
   const nameX = avX + avW + 44;
   const nameY = PAD + 32;
-  const { svg: nSvg, css: nCss, w: nW, h: nH } = nameSVG(cfg.shortName, c, nameX, nameY);
+  const { svg: nSvg, css: nCss, w: nW, h: nH } = nameSVG(cfg.shortName, c, nameX, nameY, 11, 3);
 
   const roleY = nameY + nH + 30;
   const locY  = roleY + 32;
