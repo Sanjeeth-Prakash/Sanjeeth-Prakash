@@ -167,9 +167,7 @@ w('about-light.svg', aboutCard(L));
 
 // ── Stack card ────────────────────────────────────────────────────────────────
 const stack = [
-  'Python','PyTorch','scikit-learn','LangChain','FastAPI','Rust',
-  'React','Node.js','PostgreSQL','Docker','Git','Linux',
-  'Groq','Chroma','Tailwind','TypeScript',
+  'Python','Java','API','SQL','Git','RAG','LLM',
 ];
 
 function stackCard(c) {
