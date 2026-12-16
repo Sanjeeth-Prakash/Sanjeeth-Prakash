@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="132" viewBox="0 0 1280 132">
+<style>*{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}</style>
+<rect width="1280" height="132" rx="10" fill="#FFF8F5"/>
+<rect x="24" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="94" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">Python</text>
+<rect x="172" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="242" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">PyTorch</text>
+<rect x="320" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="390" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">scikit-learn</text>
+<rect x="468" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="538" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">LangChain</text>
+<rect x="616" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="686" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">FastAPI</text>
+<rect x="764" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="834" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">Rust</text>
+<rect x="912" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="982" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">React</text>
+<rect x="1060" y="24" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="1130" y="46" font-size="12" fill="#1A0A0A" text-anchor="middle">Node.js</text>
+<rect x="24" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="94" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">PostgreSQL</text>
+<rect x="172" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="242" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Docker</text>
+<rect x="320" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="390" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Git</text>
+<rect x="468" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="538" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Linux</text>
+<rect x="616" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="686" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Groq</text>
+<rect x="764" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="834" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Chroma</text>
+<rect x="912" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="982" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">Tailwind</text>
+<rect x="1060" y="66" width="140" height="36" rx="6" fill="#FBF3EC"/>
+<text x="1130" y="88" font-size="12" fill="#1A0A0A" text-anchor="middle">TypeScript</text>
+</svg>

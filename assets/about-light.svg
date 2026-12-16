@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="130" viewBox="0 0 1280 130">
+<style>*{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}</style>
+<rect width="1280" height="130" rx="10" fill="#FFF8F5"/>
+<text x="48" y="62" font-size="18">🎓</text>
+<text x="48" y="90" font-size="13" fill="#1A0A0A" font-weight="600">B.Tech IT · SRM IST Chennai, 2024</text>
+<text x="348" y="62" font-size="18">💼</text>
+<text x="348" y="90" font-size="13" fill="#1A0A0A" font-weight="600">Looking for AI / ML engineer roles</text>
+<text x="648" y="62" font-size="18">🛠</text>
+<text x="648" y="90" font-size="13" fill="#1A0A0A" font-weight="600">PyTorch · LangChain · Rust · React</text>
+<text x="948" y="62" font-size="18">📍</text>
+<text x="948" y="90" font-size="13" fill="#1A0A0A" font-weight="600">Chennai, India</text>
+</svg>
