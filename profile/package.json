@@ -1,0 +1,17 @@
+{
+  "name": "github-profile-cards",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "render": "node render.mjs",
+    "build": "node fetch.mjs && node render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5",
+    "simple-icons": "13.19.0"
+  },
+  "allowScripts": {
+    "sharp@0.33.5": true
+  }
+}

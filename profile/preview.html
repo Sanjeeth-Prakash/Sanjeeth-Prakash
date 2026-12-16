@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>SANJEETH — Profile Preview</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0d1117;padding:20px;font-family:sans-serif}
+  body.light{background:#f0f0f0}
+  .container{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+  img{display:block;border-radius:10px;width:100%}
+  .full{width:100%} .half{flex:1} .quarter{flex:1}
+  .row{display:flex;gap:10px}
+  .toggle{position:fixed;top:16px;right:16px;padding:8px 18px;background:#e1141a;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:14px;font-weight:bold}
+</style></head>
+<body>
+<button class="toggle" onclick="document.body.classList.toggle('light');document.querySelectorAll('img[data-dark]').forEach(i=>i.src=document.body.classList.contains('light')?i.dataset.light:i.dataset.dark)">
+  Toggle Light / Dark
+</button>
+<div class="container"><img src="profile/cards/header-dark.svg" data-dark="profile/cards/header-dark.svg" data-light="profile/cards/header-light.svg" class="full" alt="header">
+<img src="profile/cards/about-dark.svg" data-dark="profile/cards/about-dark.svg" data-light="profile/cards/about-light.svg" class="full" alt="about">
+<img src="profile/cards/stack-dark.svg" data-dark="profile/cards/stack-dark.svg" data-light="profile/cards/stack-light.svg" class="full" alt="stack">
+<div class="row"><img src="profile/cards/stats-dark.svg" data-dark="profile/cards/stats-dark.svg" data-light="profile/cards/stats-light.svg" class="half" alt="stats"> <img src="profile/cards/langs-dark.svg" data-dark="profile/cards/langs-dark.svg" data-light="profile/cards/langs-light.svg" class="half" alt="langs"></div>
+<img src="profile/cards/streak-dark.svg" data-dark="profile/cards/streak-dark.svg" data-light="profile/cards/streak-light.svg" class="full" alt="streak">
+<img src="profile/cards/projects-heading-dark.svg" data-dark="profile/cards/projects-heading-dark.svg" data-light="profile/cards/projects-heading-light.svg" class="full" alt="projects-heading">
+<div class="row"><img src="profile/cards/project-0-dark.svg" data-dark="profile/cards/project-0-dark.svg" data-light="profile/cards/project-0-light.svg" class="half" alt="project-0"> <img src="profile/cards/project-1-dark.svg" data-dark="profile/cards/project-1-dark.svg" data-light="profile/cards/project-1-light.svg" class="half" alt="project-1"></div>
+<div class="row"><img src="profile/cards/project-2-dark.svg" data-dark="profile/cards/project-2-dark.svg" data-light="profile/cards/project-2-light.svg" class="half" alt="project-2"> <img src="profile/cards/project-3-dark.svg" data-dark="profile/cards/project-3-dark.svg" data-light="profile/cards/project-3-light.svg" class="half" alt="project-3"></div>
+<div class="row"><img src="profile/cards/link-0-dark.svg" data-dark="profile/cards/link-0-dark.svg" data-light="profile/cards/link-0-light.svg" class="quarter" alt="link-0"> <img src="profile/cards/link-1-dark.svg" data-dark="profile/cards/link-1-dark.svg" data-light="profile/cards/link-1-light.svg" class="quarter" alt="link-1"> <img src="profile/cards/link-2-dark.svg" data-dark="profile/cards/link-2-dark.svg" data-light="profile/cards/link-2-light.svg" class="quarter" alt="link-2"> <img src="profile/cards/link-3-dark.svg" data-dark="profile/cards/link-3-dark.svg" data-light="profile/cards/link-3-light.svg" class="quarter" alt="link-3"></div>
+<img src="profile/cards/footer-dark.svg" data-dark="profile/cards/footer-dark.svg" data-light="profile/cards/footer-light.svg" class="full" alt="footer">
+</div>
+</body></html>

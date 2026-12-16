@@ -1,0 +1,70 @@
+{
+  "username": "Sanjeeth-Prakash",
+  "shortName": "SANJEETH",
+  "role": "AI Engineer · LLMs · RAG · Computer Vision",
+  "location": "Chennai, India",
+  "about": [
+    "Building OctaDeck: local LLM gateway across 10+ providers",
+    "Learning: edge AI, multilingual NLP, evaluation systems",
+    "Shipped: Call QA automation pipeline — 95%+ accuracy at Yuverse",
+    "Started shipping AI systems to production: 2024"
+  ],
+  "stack": [
+    "Python", "FastAPI", "PyTorch", "scikit-learn",
+    "Ollama", "SQLite", "NumPy", "Pandas",
+    "Docker", "Kubernetes", "AWS S3", "Git",
+    "LangChain", "OpenAI", "Linux", "WebSocket"
+  ],
+  "projects": [
+    {
+      "name": "Refinery",
+      "link": "https://github.com/Sanjeeth-Prakash/Refinery",
+      "description": "LLM-driven AutoML agent — selects, trains and tunes models on any dataset via tool-calling. F1 up to 0.99.",
+      "language": "Python",
+      "tags": ["LLM", "AutoML", "Agents"]
+    },
+    {
+      "name": "AuditIQ",
+      "link": "https://github.com/Sanjeeth-Prakash/AuditIQ",
+      "description": "Fully local call QA platform — faster-whisper + Qwen 2.5 via Ollama. 95%+ accuracy vs manual review.",
+      "language": "Python",
+      "tags": ["LLM", "FastAPI", "Whisper"]
+    },
+    {
+      "name": "OctaDeck",
+      "link": "https://github.com/Sanjeeth-Prakash/OctaDeck",
+      "description": "Local LLM gateway with OpenAI-compatible API, tier-based routing across 10+ providers with auto-fallback.",
+      "language": "Python",
+      "tags": ["LLM", "Gateway", "FastAPI"]
+    },
+    {
+      "name": "Traffic Light AI",
+      "link": "https://github.com/Sanjeeth-Prakash/Adaptive-Traffic-Light",
+      "description": "Real-time emergency vehicle detection — YOLOv8n, 90.6% precision, Arduino-based signal control.",
+      "language": "Python",
+      "tags": ["YOLOv8", "Arduino", "CV"]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/sxnjxxth/",
+    "github": "https://github.com/Sanjeeth-Prakash",
+    "linkedin": "https://www.linkedin.com/in/sanjeethprakash/",
+    "email": "sanjeethprakash2004@gmail.com"
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
