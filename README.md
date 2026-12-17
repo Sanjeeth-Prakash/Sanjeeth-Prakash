@@ -1,42 +1,26 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/header-dark.svg"><img alt="hey, i'm sanjeeth" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/header-light.svg" width="100%"></picture>
+﻿<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=sanjeeth-prakash&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221991298%3Fu%3Dba714351aafc9a46227ae952ba70b56638e6f239%26v%3D4&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=sanjeeth-prakash&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221991298%3Fu%3Dba714351aafc9a46227ae952ba70b56638e6f239%26v%3D4&mode=dark&v=2026-12-16" width="100%" alt="A map of Sanjeeth's projects" />
+</picture>
 
-<a href="https://github.com/Sanjeeth-Prakash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/github-dark.svg"><img alt="github" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/github-light.svg" width=""></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/sanjeethprakash/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/linkedin-dark.svg"><img alt="linkedin" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/linkedin-light.svg" width=""></picture></a>&nbsp;
-<a href="https://www.instagram.com/sxnjxxth/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/instagram-dark.svg"><img alt="instagram" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/instagram-light.svg" width=""></picture></a>&nbsp;
-<a href="mailto:prakash249@yahoo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/email-dark.svg"><img alt="email" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/email-light.svg" width=""></picture></a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=sanjeeth-prakash&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="Languages on the map" />
+</picture>
 
-<br>
+<a href="https://github.com/sanjeeth-prakash">GitHub</a> &middot; <a href="https://sanjeeth-portfolio.netlify.app">Website</a>
 
-### projects
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="About Sanjeeth: naurr!" />
+</picture>
 
-<a href="https://github.com/Sanjeeth-Prakash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/refinery-dark.svg"><img alt="Refinery" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/refinery-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/Sanjeeth-Prakash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/auditiq-dark.svg"><img alt="AuditIQ" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/auditiq-light.svg" width="49%"></picture></a>
+### Up close
 
-<a href="https://github.com/Sanjeeth-Prakash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/octadeck-dark.svg"><img alt="OctaDeck" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/octadeck-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/Sanjeeth-Prakash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/traffic-light-ai-dark.svg"><img alt="Traffic Light AI" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/traffic-light-ai-light.svg" width="49%"></picture></a>
+<a href="https://github.com/Sanjeeth-Prakash/Refinery-AutoML"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=0&r=Refinery-AutoML&mode=light&v=2026-12-16" /><img src="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=0&r=Refinery-AutoML&mode=dark&v=2026-12-16" width="49%" alt="Refinery-AutoML" /></picture></a> <a href="https://github.com/Sanjeeth-Prakash/AuditIQ"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=1&r=AuditIQ&mode=light&v=2026-12-16" /><img src="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=1&r=AuditIQ&mode=dark&v=2026-12-16" width="49%" alt="AuditIQ" /></picture></a>
+<a href="https://sanjeeth-prakash.github.io/OctaDeck/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=2&r=OctaDeck&mode=light&v=2026-12-16" /><img src="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=2&r=OctaDeck&mode=dark&v=2026-12-16" width="49%" alt="OctaDeck" /></picture></a> <a href="https://github.com/Sanjeeth-Prakash/piratrue"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=3&r=piratrue&mode=light&v=2026-12-16" /><img src="https://www.gitskins.com/api/section/map-card?username=sanjeeth-prakash&i=3&r=piratrue&mode=dark&v=2026-12-16" width="49%" alt="piratrue" /></picture></a>
 
-<br>
-
-### about
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/about-dark.svg"><img alt="about" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/about-light.svg" width="100%"></picture>
-
-<br>
-
-### activity
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sanjeeth-Prakash&show_icons=true&theme=transparent&hide_border=true&title_color=C0392B&text_color=8B949E&icon_color=C0392B" width="100%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeeth-Prakash&layout=compact&theme=transparent&hide_border=true&title_color=C0392B&text_color=8B949E" width="100%"/>
-
-<img src="https://streak-stats.demolab.com/?user=Sanjeeth-Prakash&theme=transparent&hide_border=true&ring=C0392B&fire=C0392B&currStreakLabel=C0392B" width="100%"/>
-
-<br>
-
-### stack
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/python-dark.svg"><img alt="Python" title="Python" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/python-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/java-dark.svg"><img alt="Java" title="Java" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/java-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/api-dark.svg"><img alt="API" title="API" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/api-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/sql-dark.svg"><img alt="SQL" title="SQL" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/sql-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/git-dark.svg"><img alt="Git" title="Git" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/git-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/rag-dark.svg"><img alt="RAG" title="RAG" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/rag-light.svg" height="40"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/llm-dark.svg"><img alt="LLM" title="LLM" src="https://raw.githubusercontent.com/Sanjeeth-Prakash/Sanjeeth-Prakash/main/assets/stack/llm-light.svg" height="40"></picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=sanjeeth-prakash&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
