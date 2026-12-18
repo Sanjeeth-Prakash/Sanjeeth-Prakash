@@ -15,7 +15,4 @@
   <img src="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="About Sanjeeth: naurr!" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=sanjeeth-prakash&mode=light&v=2026-12-16" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, Java, JavaScript, Node.js, SQL, Databases, APIs, RAG, AI/ML" />
