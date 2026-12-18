@@ -10,9 +10,4 @@
 
 <a href="https://github.com/sanjeeth-prakash">GitHub</a> &middot; <a href="https://sanjeeth.pages.dev">Website</a> &middot; <a href="https://drive.google.com/file/d/1dBy2HPu6N2nEOLiima0npeAcZT-MSH5L/view?usp=sharing">Resume</a>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=light&v=2026-12-16" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=sanjeeth-prakash&mode=dark&v=2026-12-16" width="100%" alt="About Sanjeeth: naurr!" />
-</picture>
-
 <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, Java, JavaScript, Node.js, SQL, Databases, APIs, RAG, AI/ML" />
