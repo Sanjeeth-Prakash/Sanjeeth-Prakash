@@ -10,4 +10,4 @@
 
 <a href="https://github.com/sanjeeth-prakash">GitHub</a> &middot; <a href="https://sanjeeth.pages.dev">Website</a> &middot; <a href="https://drive.google.com/file/d/1dBy2HPu6N2nEOLiima0npeAcZT-MSH5L/view?usp=sharing">Resume</a>
 
-<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, Java, JavaScript, Node.js, SQL, Databases, APIs, RAG, AI/ML" />
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, Java, JavaScript, Node.js, SQL, Databases, APIs, RAG, MCP, AI/ML" />
